@@ -8,12 +8,13 @@ Le serveur Psychic utilise une base de données SQL pour stocker les comptes uti
 Toutes les versions sont compilées avec la dernière version du [JDK d'Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Si vous êtes sous Linux/Unix avec l'[OpenJDK](http://openjdk.java.net) installé, il est possible que vous ayez besoin de télécharger le [JDK d'Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) ou de recompiler le serveur.
 
 
+
+
+
 # Installation depuis une version compilée
 
-
-
 #### Récupération des fichiers
-Pour télécharger la dernière version publiée du serveur (_psychic-soul_java8_x-x-x.tar_) ainsi que le schéma de la base de donnée (_netsoul_account.sql_), rendez-vous sur la page des [releases](https://github.com/0xbaadf00d/psychic-soul/releases) du projet.
+Pour télécharger la dernière version publiée du serveur (_psychic-soul_java8_x-x-x.tar_) ainsi que le schéma de la base de données (_netsoul_account.sql_), rendez-vous sur la page des [releases](https://github.com/0xbaadf00d/psychic-soul/releases) du projet.
 
 
 #### Exécution du serveur
