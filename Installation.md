@@ -13,6 +13,7 @@ Toutes les versions sont compilées avec la dernière version du [JDK d'Oracle](
 
 # Installation depuis les sources
 
+#### Compilation
 En plus du JDK, l'outil [Maven](http://maven.apache.org/) devra être installé et fonctionnel pour compiler les sources de ce projet.
 
     #> git clone https://github.com/0xbaadf00d/psychic-soul.git
@@ -22,6 +23,12 @@ En plus du JDK, l'outil [Maven](http://maven.apache.org/) devra être installé 
 
 Une fois l'exécution de la commande `maven package` terminée, le binaire du serveur, les fichiers de configuration, la documentation ainsi que les dépendances se trouveront dans le répertoire _target_
 
+
+#### Exécution du serveur
+Une fois le serveur compilé, il suffit d'utiliser la commande `java`.
+
+    #> cd target
+    #> java -Dlog4j.configuration=file:./log4j.xml -Dcore.configuration=file:./configuration.properties -jar psychic-soul_1.0.0.jar
 
 
 
