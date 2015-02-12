@@ -44,3 +44,25 @@ Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la command
     #> tar xvf psychic-soul_java8_1-0-0.tar
     #> cd psychic-soul_java8_1-0-0
     #> java -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.0.0.jar
+
+
+
+# Configuration
+
+#### configuration.properties
+qsd
+
+| Paramètre                        | Désignation           | Valeur par défaut  |
+| -------------------------------- | --------------------- | ------------------:|
+| server.socket.port               | right-aligned         | $1600              |
+| server.socket.ttl                | centered              |   $12              |
+| server.socket.maxconn            | are neat              |    $1              |
+|  |                       |                    |
+|  |                       |                    |
+|  |                       |                    |
+|  |                       |                    |
+|  |                       |                    |
+|  |                       |                    |
+| server.config.max_sess_per_login |                       |                    |
+
+#### log4j.xml
