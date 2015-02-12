@@ -1,0 +1,20 @@
+# Installation depuis une version compilée
+
+#### Base de données
+Le serveur Psychic utilise une base de données SQL pour stocker les comptes utilisateurs. L'utilisation de SQLite est possible mais il est impératif de configurer le paramètre `server.database.usebuiltin` à _false_ dans le fichier de configuration.
+
+
+#### Java
+Toutes les versions sont compilées avec la dernière version du [JDK d'Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Si vous êtes sous Linux/Unix avec l'[OpenJDK](http://openjdk.java.net) installé, il est possible que vous ayez besoin de télécharger le [JDK d'Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) ou de recompiler le serveur.
+
+
+#### Récupération des fichiers
+Pour télécharger la dernière version publiée du serveur (_psychic-soul_java8_x-x-x.tar_) ainsi que le schéma de la base de donnée (_netsoul_account.sql_), rendez-vous sur la page des [releases](https://github.com/0xbaadf00d/psychic-soul/releases) du projet.
+
+
+#### Exécution du serveur
+Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la commande `java`.
+
+    #> tar xvf psychic-soul_java8_1-0-0.tar
+    #> cd psychic-soul_java8_1-0-0
+    #> java -Dlog4j.configuration=file:./log4j.xml -Dcore.configuration=file:./configuration.properties -jar psychic-soul_1.0.0.jar
