@@ -53,15 +53,15 @@ Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la command
 
 | Paramètre                        | Désignation           |
 | -------------------------------- | --------------------- |
-| server.socket.port               | Port d'écoute du serveur         |
-| server.socket.ttl                | Nombre de seconde avant qu'une connexion inactive ne soit fermée              |
-| server.socket.maxconn            | Nombre maximal de connexions autorisées              |
-| server.database.driver           | Pilote JDBC à utiliser                      |
-| server.database.url              | URL pour se connecter à la base de données                      |
-| server.database.username         | Nom d'utilisateur                      |
-| server.database.password         | Mot de passe                      |
-| server.database.usebuiltin       | Utilisation des fonctions MD5() et CONCAT() du SGDB. Dans le cas d'une authentification classique (sans kerberos), cela permet de ne pas faire transiter le mot de passe _socks_ de la DB vers l'application.                       |
-| server.config.max_sess_per_login | Nombre de sessions autorisées par utilisateur (multi-log)                      |
+| server.socket.port               | Port d'écoute du serveur |
+| server.socket.ttl                | Nombre de seconde avant qu'une connexion inactive ne soit fermée |
+| server.socket.maxconn            | Nombre maximal de connexions autorisées |
+| server.database.driver           | Pilote JDBC à utiliser |
+| server.database.url              | URL pour se connecter à la base de données |
+| server.database.username         | Nom d'utilisateur |
+| server.database.password         | Mot de passe |
+| server.database.usebuiltin       | Utilisation des fonctions MD5() et CONCAT() du SGDB. Dans le cas d'une authentification classique (sans kerberos), cela permet de ne pas faire transiter le mot de passe _socks_ de la DB vers l'application |
+| server.config.max_sess_per_login | Nombre de sessions autorisées par utilisateur (multi-log) |
 
 #### log4j.xml
 
