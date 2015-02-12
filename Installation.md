@@ -1,4 +1,4 @@
-# Installation depuis une version compilée
+# Prérequis
 
 #### Base de données
 Le serveur Psychic utilise une base de données SQL pour stocker les comptes utilisateurs. L'utilisation de SQLite est possible mais il est impératif de configurer le paramètre `server.database.usebuiltin` à _false_ dans le fichier de configuration.
@@ -6,6 +6,10 @@ Le serveur Psychic utilise une base de données SQL pour stocker les comptes uti
 
 #### Java
 Toutes les versions sont compilées avec la dernière version du [JDK d'Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Si vous êtes sous Linux/Unix avec l'[OpenJDK](http://openjdk.java.net) installé, il est possible que vous ayez besoin de télécharger le [JDK d'Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) ou de recompiler le serveur.
+
+
+# Installation depuis une version compilée
+
 
 
 #### Récupération des fichiers
