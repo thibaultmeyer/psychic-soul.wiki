@@ -51,17 +51,17 @@ Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la command
 
 #### configuration.properties
 
-| Paramètre                        | Désignation           | Valeur par défaut  |
-| -------------------------------- | --------------------- | ------------------:|
-| server.socket.port               | Port d'écoute du serveur         | 4242               |
-| server.socket.ttl                | Nombre de seconde avant qu'une connexion inactive ne soit fermée              | 30                 |
-| server.socket.maxconn            | Nombre maximal de connexions autorisées              | 4096               |
-| server.database.driver           | Pilote JDBC à utiliser                      | com.mysql.jdbc.Driver                  |
-| server.database.url              | URL pour se connecter à la base de données                      | jdbc:mysql://127.0.0.1:3306/ns_server                  |
-| server.database.username         | Nom d'utilisateur                      | ns_server                  |
-| server.database.password         | Mot de passe                      | lolilol                  |
-| server.database.usebuiltin       | Utilisation des fonctions MD5() et CONCAT() du SGDB. Dans le cas d'une authentification classique (sans kerberos), cela permet de ne pas faire transiter le mot de passe _socks_ de la DB vers l'application.                       | true              |
-| server.config.max_sess_per_login | Nombre de sessions autorisées par utilisateur (multi-log)                      | 5                  |
+| Paramètre                        | Désignation           |
+| -------------------------------- | --------------------- |
+| server.socket.port               | Port d'écoute du serveur         |
+| server.socket.ttl                | Nombre de seconde avant qu'une connexion inactive ne soit fermée              |
+| server.socket.maxconn            | Nombre maximal de connexions autorisées              |
+| server.database.driver           | Pilote JDBC à utiliser                      |
+| server.database.url              | URL pour se connecter à la base de données                      |
+| server.database.username         | Nom d'utilisateur                      |
+| server.database.password         | Mot de passe                      |
+| server.database.usebuiltin       | Utilisation des fonctions MD5() et CONCAT() du SGDB. Dans le cas d'une authentification classique (sans kerberos), cela permet de ne pas faire transiter le mot de passe _socks_ de la DB vers l'application.                       |
+| server.config.max_sess_per_login | Nombre de sessions autorisées par utilisateur (multi-log)                      |
 
 #### log4j.xml
 
