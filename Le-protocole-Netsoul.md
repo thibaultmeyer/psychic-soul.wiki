@@ -1,0 +1,2 @@
+#### A propos du protocole
+Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d’une commande sont obligatoirement séparés par un espace.
