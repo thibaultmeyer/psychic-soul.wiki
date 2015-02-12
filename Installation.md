@@ -50,19 +50,34 @@ Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la command
 # Configuration
 
 #### configuration.properties
-qsd
 
 | Paramètre                        | Désignation           | Valeur par défaut  |
 | -------------------------------- | --------------------- | ------------------:|
-| server.socket.port               | right-aligned         | $1600              |
-| server.socket.ttl                | centered              |   $12              |
-| server.socket.maxconn            | are neat              |    $1              |
-|  |                       |                    |
-|  |                       |                    |
-|  |                       |                    |
-|  |                       |                    |
-|  |                       |                    |
-|  |                       |                    |
-| server.config.max_sess_per_login |                       |                    |
+| server.socket.port               | Port d'écoute du serveur         | 4242               |
+| server.socket.ttl                | Nombre de seconde avant qu'une connexion inactive ne soit fermée              | 30                 |
+| server.socket.maxconn            | Nombre maximal de connexions autorisées              | 4096               |
+| server.database.driver           | Pilote JDBC à utiliser                      | com.mysql.jdbc.Driver                  |
+| server.database.url              | URL pour se connecter à la base de données                      | jdbc:mysql://127.0.0.1:3306/ns_server                  |
+| server.database.username         | Nom d'utilisateur                      | ns_server                  |
+| server.database.password         | Mot de passe                      | lolilol                  |
+| server.database.usebuiltin       | Utilisation des fonctions MD5() et CONCAT() du SGDB. Dans le cas d'une authentification classique (sans kerberos), cela permet de ne pas faire transiter le mot de passe _socks_ de la DB vers l'application.                       | true              |
+| server.config.max_sess_per_login | Nombre de sessions autorisées par utilisateur (multi-log)                      | 5                  |
 
 #### log4j.xml
+
+    <?xml version="1.0" encoding="UTF-8" ?>
+    <!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
+    
+    <log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/">
+        <appender name="A1" class="org.apache.log4j.ConsoleAppender">
+            <param name="Target" value="System.out"/>
+            <layout class="org.apache.log4j.PatternLayout">
+                <param name="ConversionPattern" value="[%d{yyyy-MM-dd HH:mm:ss,SSS}] %-5p - %c (%t) %x- %m%n"/>
+            </layout>
+        </appender>
+    
+        <root>
+            <priority value ="DEBUG" />
+            <appender-ref ref="A1" />
+        </root>
+    </log4j:configuration>
