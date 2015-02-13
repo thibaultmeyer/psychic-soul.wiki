@@ -2,7 +2,6 @@
 Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d’une commande sont obligatoirement séparés par un espace.
 
 ## Authentification
-
 Dès la connexion établie, le serveur doit envoyer une chaine de caractères respectant le format suivant :
 
     salut <fd_client> <hash_md5_aleatoire> <ip_du_client> <port_du_client> <timestamp>
@@ -59,3 +58,12 @@ En cas de réussite, le serveur retournera :
 
     rep 002 -- cmd end
 
+
+## Ping
+En cas d'inactivité, le serveur peut envoyer une commande `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
+
+Par exemple, si le serveur envoie la commande suivante à un client inactif :
+
+    ping 10
+
+Le client est averti que s'il n'envoie pas de nouvelles commandes, sa connexion sera fermée dans 10 secondes.
