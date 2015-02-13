@@ -6,7 +6,7 @@
 * [Installation depuis les sources](#installation-depuis-les-sources)
   * [Compilation](#compilation)
   * [Exécution du serveur](#exécution-du-serveur)
-* [Installation depuis une version compilée](#installation-depuis-une-version-compil\ée)
+* [Installation depuis une version compilée](#installation-depuis-une-version-compilée)
   * [Récupération des fichiers](#récupération-des-fichiers)
   * [Exécution du serveur](#exécution-du-serveur-1)
 * [Configuration](#configuration)
