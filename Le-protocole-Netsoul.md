@@ -67,6 +67,3 @@ Par exemple, si le serveur envoie la commande suivante à un client inactif :
     ping 10
 
 Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucune commande particulière à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
-
-    ping
-
