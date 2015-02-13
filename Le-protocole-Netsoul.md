@@ -2,7 +2,7 @@
 * [A propos du protocole](#a-propos-du-protocole)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
-  * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-m%C3%A9thode-basique-md5)
+  * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
 * [Ping](#ping)
 
 ## A propos du protocole
