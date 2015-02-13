@@ -9,7 +9,7 @@
 Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d'une commande sont obligatoirement séparés par un espace.
 
 ## Authentification
-Dès la connexion établie, le serveur doit envoyer une chaine de caractères respectant le format suivant :
+Dès que la connexion est établie, le serveur doit envoyer une chaine de caractères respectant le format suivant :
 
     salut <fd_client> <hash_md5_aleatoire> <ip_du_client> <port_du_client> <timestamp>
 
