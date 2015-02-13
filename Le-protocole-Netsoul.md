@@ -15,6 +15,7 @@ Le client doit initier une procédure d’authentification à l’aide de la com
 
     auth_ag <user|ext_user> none none
 
+
 Les deuxième et troisième paramètres sont ignorés par le serveur mais le protocole impose que la commande `auth_ag` soit utilisée avec 3 paramètres.
 
 Suivant la valeur choisie pour le premier paramètre, certaines commandes à envoyer au serveur ne seront pas préfixées de la même manière.
@@ -28,4 +29,33 @@ _[Update 14-02-2015]_ Il semblerait que la valeur "user" du premier paramètre n
 
 
 #### Utilisation de la méthode basique (MD5)
-.
+Pour s'authentifier en utilisant la méthode basique, le client doit au préalable générer un hash MD5 particulier puis utiliser la commande `user_log` ou `ext_user_log` (en fonction ce qui a été choisi précédemment).
+
+```bash
+hash = MD5("<hash_md5>-<host_client>/<port_client><account_password>")
+```
+
+| Variable | Description |
+|----------|-------------|
+| hash_md5 | Le hash MD5 aléatoire reçu du server |
+| host_client | Votre adresse IP perçue par le serveur |
+| port_client | Le port utilisée par votre connexion sur le serveur |
+| account_password | Le mot de passe de votre compte Netsoul |
+
+Les valeurs à utiliser pour les variables _hash_md5_, _host_client_ et _port_client_ sont directement issues de la chaîne de caractères reçue à l'ouverture de la connexion.
+
+Le client devra alors envoyer sa requête d'authentification :
+
+    ext_user_log <login> <hash> <client_name> <location>
+
+| Variable | Description | Limitation |
+|----------|-------------|------------|
+| login | Votre nom d'utilisateur | Seuls les caractères de A à Z, a à z, 9 à 0, _tiret_ et _underscore_ sont autorisés. Taille maximal: 25 |
+| hash | Le hash MD5 généré à l'instant | - |
+| client_name | Le nom du client (ex: Instantbird) | Doit être URL encodé, Taille maximal: 64 |
+| location | Où vous trouvez-vous ? | Doit être URL encodé, Taille maximal: 64 |
+
+En cas de réussite, le serveur retournera :
+
+    rep 002 -- cmd end
+
