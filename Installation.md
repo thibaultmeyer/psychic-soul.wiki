@@ -1,4 +1,20 @@
-# Prérequis
+## Sommaire
+
+* [Prérequis](#pr%C3%A9requis)
+  * [Base de données](#base-de-donn%C3%A9es)
+  * [Java](#java)
+* [Installation depuis les sources](#installation-depuis-les-sources)
+  * [Compilation](#compilation)
+  * [Exécution du serveur](#ex%C3%A9cution-du-serveur)
+* [Installation depuis une version compilée](#installation-depuis-une-version-compil%C3%A9e)
+  * [Récupération des fichiers](#r%C3%A9cup%C3%A9ration-des-fichiers)
+  * [Exécution du serveur](#ex%C3%A9cution-du-serveur-1)
+* [Configuration](#configuration)
+  * [configuration.properties](#configurationproperties)
+  * [log4j.xml](#log4jxml)
+
+
+## Prérequis
 
 #### Base de données
 Le serveur Psychic utilise une base de données SQL pour stocker les comptes utilisateurs. L'utilisation de SQLite est possible mais il est impératif de configurer le paramètre `server.database.usebuiltin` à _false_ dans le fichier de configuration.
@@ -11,7 +27,7 @@ Toutes les versions sont compilées avec la dernière version du [JDK d'Oracle](
 
 
 
-# Installation depuis les sources
+## Installation depuis les sources
 
 #### Compilation
 En plus du JDK, l'outil [Maven](http://maven.apache.org/) devra être installé et fonctionnel pour compiler les sources de ce projet.
@@ -32,7 +48,7 @@ Une fois le serveur compilé, il suffit d'utiliser la commande `java`.
 
 
 
-# Installation depuis une version compilée
+## Installation depuis une version compilée
 
 #### Récupération des fichiers
 Pour télécharger la dernière version publiée du serveur (_psychic-soul_java8_x-x-x.tar_) ainsi que le schéma de la base de données (_netsoul_account.sql_), rendez-vous sur la page des [releases](https://github.com/0xbaadf00d/psychic-soul/releases) du projet.
@@ -47,7 +63,7 @@ Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la command
 
 
 
-# Configuration
+## Configuration
 
 #### configuration.properties
 
