@@ -1,5 +1,12 @@
+## Sommaire
+* [A propos du protocole](#a-propos-du-protocole)
+* [Authentification](#authentification)
+  * [Choix de l'agent](#choix-de-lagent)
+  * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-m%C3%A9thode-basique-md5)
+* [Ping](#ping)
+
 ## A propos du protocole
-Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d’une commande sont obligatoirement séparés par un espace.
+Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d'une commande sont obligatoirement séparés par un espace.
 
 ## Authentification
 Dès la connexion établie, le serveur doit envoyer une chaine de caractères respectant le format suivant :
@@ -9,8 +16,8 @@ Dès la connexion établie, le serveur doit envoyer une chaine de caractères re
 Ces informations sont à conserver uniquement dans le cadre de l'authentification via la méthode basique (MD5).
 
 
-#### Choix de l’agent
-Le client doit initier une procédure d’authentification à l’aide de la commande `auth_ag` en spécifiant le type de l’agent d’authentification voulu : interne au PIE ou externe.
+#### Choix de l'agent
+Le client doit initier une procédure d'authentification à l'aide de la commande `auth_ag` en spécifiant le type de l'agent d'authentification voulu : interne au PIE ou externe.
 
     auth_ag <user|ext_user> none none
 
