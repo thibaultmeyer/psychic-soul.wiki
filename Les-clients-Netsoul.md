@@ -8,6 +8,6 @@
 | **SameSoul** | ![Windows][logoWindows] | Ce client est à fuir comme la peste, il plante toutes les dix secondes | [Site officiel](http://www.pingou.fr/Pingou/Samesoul/samesoul.php) |
 | **Soulmebaby** | ![Linux][logoLinux] ![MacOS][logoMacOS] ![Windows][logoWindows] | Client QT développé par des étudiants de l'EPITA | [Assembla](https://www.assembla.com/wiki/show/netsoul/SoulMeBaby) |
 
-[logoLinux]: https://dl.dropboxusercontent.com/u/37895949/github.com/psychic-soul/wiki/apple.png
-[logoMacOS]: https://dl.dropboxusercontent.com/u/37895949/github.com/psychic-soul/wiki/linux.png
+[logoLinux]: https://dl.dropboxusercontent.com/u/37895949/github.com/psychic-soul/wiki/linux.png
+[logoMacOS]: https://dl.dropboxusercontent.com/u/37895949/github.com/psychic-soul/wiki/apple.png
 [logoWindows]: https://dl.dropboxusercontent.com/u/37895949/github.com/psychic-soul/wiki/windows.png
