@@ -13,7 +13,7 @@ Le protocole de communication Netsoul est basé sur un format texte. Toutes les 
 ## Les codes de statut
 Certaines commandes retourneront un code de statut pour informer le client du résultat de celles-ci. Il se présentera toujours sous cette forme :
 
-    rep <code> -- <message>
+    rep <code> -- <message_associé>
 
 #### Netsoul
 
