@@ -11,7 +11,7 @@ Le protocole de communication Netsoul est basé sur un format texte. Toutes les 
 
 
 ## Les codes de statut
-Certaines commandes retourneront un code de statut pour informer le client du résultat de celles-ci. Il se présentera toujours sous cette forme :
+Certaines commandes retourneront un code de statut pour informer le client du résultat de leur exécution. Il se présentera toujours sous cette forme :
 
     rep <code> -- <message_associé>
 
@@ -43,7 +43,7 @@ Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psych
 
 
 ## Authentification
-Dès que la connexion est établie, le serveur doit envoyer une chaine de caractères respectant le format suivant :
+Dès que la connexion est établie, le serveur doit envoyer une chaîne de caractères respectant le format suivant :
 
     salut <fd_client> <hash_md5_aleatoire> <ip_du_client> <port_du_client> <timestamp>
 
@@ -53,10 +53,15 @@ Ces informations sont à conserver uniquement dans le cadre de l'authentificatio
 #### Choix de l'agent
 Le client doit initier une procédure d'authentification à l'aide de la commande `auth_ag` en spécifiant le type de l'agent d'authentification voulu : interne au PIE ou externe.
 
-    auth_ag <user|ext_user> none none
+    auth_ag <auth_type> <csecret> <hash>
 
+| Variable | Description |
+|----------|-------------|
+| auth_type | Le type d'authentification souhaité : user ou ext_user |
+| csecret | _aucune documentation trouvée pour ce paramètre_ |
+| hash | _aucune documentation trouvée pour ce paramètre_ |
 
-Les deuxième et troisième paramètres sont ignorés par le serveur mais le protocole impose que la commande `auth_ag` soit utilisée avec 3 paramètres.
+Dans le cas _ext_user_, Les deuxième et troisième paramètres sont ignorés par le serveur mais le protocole impose que la commande `auth_ag` soit utilisée avec 3 paramètres; mettez alors la valeur _none_ pour les deux.
 
 Suivant la valeur choisie pour le premier paramètre, certaines commandes à envoyer au serveur ne seront pas préfixées de la même manière.
 
@@ -65,7 +70,7 @@ Suivant la valeur choisie pour le premier paramètre, certaines commandes à env
 | user | cmd |
 | ext_user | user_cmd |
 
-Le protocole manquant cruellement de documentation et vu le mutisme dans lequel se mure les développeurs actuel du serveur officiel, le fait que les commandes soient préfixées différemment n'est que pure hypothèse (Seul le client [Rubysoul](https://github.com/fenicks/rubysoul/) semble prendre en compte cette subtilité). La totalité des clients utilisés aujourd'hui ne supportent que l'authentification _externe_ via la méthode basique (MD5) et Kerberos (et encore pas tous pour ce dernier).
+**Attention :** Le protocole manquant cruellement de documentation et vu le mutisme dans lequel se mure les développeurs actuel du serveur officiel, le fait que les commandes soient préfixées différemment n'est que pure hypothèse (Seul le client [Rubysoul](https://github.com/fenicks/rubysoul/) semble prendre en compte cette subtilité). La totalité des clients utilisés aujourd'hui ne supportent que l'authentification _externe_ via la méthode basique (MD5) et Kerberos (et encore pas tous pour ce dernier).
 
 
 #### Utilisation de la méthode basique (MD5)
