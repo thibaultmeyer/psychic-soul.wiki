@@ -10,3 +10,4 @@ Malheureusement, ni l'exécutable ni les sources ne sont disponibles; ce qui peu
 * [Accueil](Home)
 * [Installation, Configuration & Exécution](Installation)
 * [Le protocole Netsoul](Le-protocole-Netsoul)
+* [Les clients Netsoul](Les-clients-Netsoul)
