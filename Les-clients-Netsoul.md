@@ -1,0 +1,10 @@
+| Client | Information | Lien |
+|--------|-------------|------|
+| **AdiumSoul** | Plugin pour le client Adium | [Google Code](https://code.google.com/p/adiumsoul/) |
+| **bNetsoul** | Le client officiel du groupe IONIS. Il est présent de base sur tous les _dumps_ Windows | - |
+| **dotNetSoul** | Un client sobre et efficace. | [Télécharger la V1 (MD5)](http://clients.netsoul.free.fr/clients_netsoul/dotnetsoul-0.99.30.exe) - [Télécharger la V2 (MD5 + Kerberos)](http://clients.netsoul.free.fr/clients_netsoul/dotnetsoul-2.0.zip) |
+| **Geronimo** | Client graphique en Perl/TK | [Télécharger](http://clients.netsoul.free.fr/clients_netsoul/geronimo0.8.tar.bz2) |
+| **Instantbird** | Basé sur le moteur de rendu de Mozilla et la bibliothèque "Purple" | [Site officiel](http://www.instantbird.com/) |
+| **SameSoul** | Ce client est à fuir comme la peste, il plante toutes les dix secondes | [Site officiel](http://www.pingou.fr/Pingou/Samesoul/samesoul.php) |
+| **Soulmebaby** | Client QT développé par des étudiants de l'EPITA | [Assembla](https://www.assembla.com/wiki/show/netsoul/SoulMeBaby) |
+
