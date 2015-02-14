@@ -1,5 +1,6 @@
 ## Sommaire
 * [A propos du protocole](#a-propos-du-protocole)
+* [Les codes de statut](#les-codes-de-statut)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
   * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
@@ -7,6 +8,40 @@
 
 ## A propos du protocole
 Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d'une commande sont obligatoirement séparés par un espace.
+
+
+## Les codes de statut
+
+Les mes
+
+    rep <code> -- <message>
+
+#### Netsoul
+
+| Code | Message associé |
+|------|-----------------|
+| 001 | no such cmd |
+| 002 | cmd end |
+| 003 | cmd bad number of arguments |
+| 003 | cmd bad number of arguments %d should be %d |
+| 004 | no such agent |
+| 005 | no such auth |
+| 008 | agent already log |
+| 033 | user identification fail |
+| 033 | ext user identification fail |
+
+#### Psychic
+Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psychic apporte quelques codes de statut en plus.
+
+| Code | Message associé |
+|------|-----------------|
+| 003 | cmd bad number of arguments %d should be at least %d |
+| 003 | cmd bad number of arguments %d should be between %d and %d |
+| 403 | forbidden |
+| 500 | internal error |
+| 737 | too many sessions opened |
+
+
 
 ## Authentification
 Dès que la connexion est établie, le serveur doit envoyer une chaine de caractères respectant le format suivant :
