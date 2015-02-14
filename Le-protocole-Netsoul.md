@@ -61,7 +61,7 @@ Le client doit initier une procédure d'authentification à l'aide de la command
 | csecret | _aucune documentation trouvée pour ce paramètre_ |
 | hash | _aucune documentation trouvée pour ce paramètre_ |
 
-Dans le cas _ext_user_, Les deuxième et troisième paramètres sont ignorés par le serveur mais le protocole impose que la commande `auth_ag` soit utilisée avec 3 paramètres; mettez alors la valeur _none_ pour les deux.
+Dans le cas _ext_user_, Les deuxième et troisième paramètres sont doivent être à _none_.
 
 Suivant la valeur choisie pour le premier paramètre, certaines commandes à envoyer au serveur ne seront pas préfixées de la même manière.
 
