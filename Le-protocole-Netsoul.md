@@ -70,7 +70,7 @@ Suivant la valeur choisie pour le premier paramètre, certaines commandes à env
 | user | cmd |
 | ext_user | user_cmd |
 
-**Attention :** Le protocole manquant cruellement de documentation et vu le mutisme dans lequel se mure les développeurs actuel du serveur officiel, le fait que les commandes soient préfixées différemment n'est que pure hypothèse (Seul le client [Rubysoul](https://github.com/fenicks/rubysoul/) semble prendre en compte cette subtilité). La totalité des clients utilisés aujourd'hui ne supportent que l'authentification _externe_ via la méthode basique (MD5) et Kerberos (et encore pas tous pour ce dernier).
+**Attention :** Le protocole manquant cruellement de documentation et vu le mutisme dans lequel se mure les développeurs actuels du serveur officiel, le fait que les commandes soient préfixées différemment n'est que pure hypothèse (Seul le client [Rubysoul](https://github.com/fenicks/rubysoul/) semble prendre en compte cette subtilité). La totalité des clients utilisés aujourd'hui ne supportent que l'authentification _externe_ via la méthode basique (MD5) et Kerberos (et encore pas tous pour ce dernier).
 
 
 #### Utilisation de la méthode basique (MD5)
