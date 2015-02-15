@@ -65,7 +65,7 @@ Dans le cas _ext_user_, Les deuxième et troisième paramètres sont doivent êt
 
 Suivant la valeur choisie pour le premier paramètre, certaines commandes à envoyer au serveur ne seront pas préfixées de la même manière.
 
-| Val. du 1er paramètre | Préfix |
+| Val. du 1er paramètre | Préfixe |
 |-----------------------|--------|
 | user | cmd |
 | ext_user | user_cmd |
