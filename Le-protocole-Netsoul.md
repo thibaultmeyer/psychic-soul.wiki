@@ -1,7 +1,7 @@
 ## Sommaire
 * [A propos du protocole](#a-propos-du-protocole)
-* [Les commandes](les-commandes)
-  * [State](state)
+* [Les commandes](#les-commandes)
+  * [State](#state)
 * [Les codes de statut](#les-codes-de-statut)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
