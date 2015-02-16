@@ -26,11 +26,12 @@ Certaines commandes acceptent également une liste d'identifiant, cette liste de
 
 ## Les commandes
 
-#### version (Seulement sur le serveur Psychic)
+#### version
 Retourne des informations (nom du serveur, version, date de compilation) sur le serveur.
 
     version
 
+**Attention :** Cette commande ne fonctionne que sur le serveur Psychic.
 
 
 #### list_users
