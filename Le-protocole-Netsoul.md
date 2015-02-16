@@ -49,7 +49,7 @@ Envoie un ping. Le serveur ne renverra rien suite à la commande `ping`.
 
     ping [<nombre_entier>]
 
-Le paramètre semble ne servir à rien.
+Le paramètre est optionnel et semble ne servir à rien.
 
 
 #### state
