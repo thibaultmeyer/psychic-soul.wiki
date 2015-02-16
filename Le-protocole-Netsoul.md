@@ -1,6 +1,7 @@
 ## Sommaire
 * [A propos du protocole](#a-propos-du-protocole)
 * [Les commandes](#les-commandes)
+  * [version](#version)
   * [state](#state)
   * [list_users](#list_users)
 * [Les codes de statut](#les-codes-de-statut)
@@ -24,6 +25,13 @@ Certaines commandes acceptent également une liste d'identifiant, cette liste de
 
 
 ## Les commandes
+
+#### version (Seulement sur le serveur Psychic)
+Retourne des informations (nom du serveur, version, date de compilation) sur le serveur.
+
+    version
+
+
 
 #### list_users
 Obtenir la liste des sessions connectées.
