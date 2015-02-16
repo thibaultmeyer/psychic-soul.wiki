@@ -1,15 +1,15 @@
 ## Sommaire
 * [A propos du protocole](#a-propos-du-protocole)
 * [Les commandes](#les-commandes)
-  * [state](#state)
-  * [ping](#ping)
   * [list_users](#list_users)
+  * [ping](#ping)
+  * [state](#state)
   * [version](#version)
 * [Les codes de statut](#les-codes-de-statut)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
   * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
-* [Ping](#ping)
+* [Ping](#ping-1)
 
 
 ## A propos du protocole
