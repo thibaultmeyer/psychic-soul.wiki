@@ -34,6 +34,14 @@ Obtenir la liste des sessions connectées.
 |----------|-------------|
 | filtre | (OPTIONNEL) Filtrer les résultats via le nom d'utilisateur ou le _file descriptor_. L'utilisation d'une liste est possible. |
 
+Le serveur retournera les résultats de la commandes en suivant ce format :
+
+    <file_descriptor> <login> <ip_address> <timestamp_conn> <timestamp_update> <niveau_confiance_client> <niveau_confiance_utilisateur> <système> <location> <groupe> <état>:<timestamp>
+
+Dans tous les cas, le serveur enverra le code retour suivant :
+
+    rep 002 -- cmd end
+
 #### state
 Permet de modifier le statut de la session. Le serveur ne renverra rien suite à la commande `state`.
 
