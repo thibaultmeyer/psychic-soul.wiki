@@ -1,9 +1,10 @@
 ## Sommaire
 * [A propos du protocole](#a-propos-du-protocole)
 * [Les commandes](#les-commandes)
-  * [version](#version)
   * [state](#state)
+  * [ping](#ping)
   * [list_users](#list_users)
+  * [version](#version)
 * [Les codes de statut](#les-codes-de-statut)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
@@ -26,14 +27,6 @@ Certaines commandes acceptent également une liste d'identifiant, cette liste de
 
 ## Les commandes
 
-#### version
-Retourne des informations (nom du serveur, version, date de compilation) sur le serveur.
-
-    version
-
-**Attention :** Cette commande ne fonctionne que sur le serveur Psychic.
-
-
 #### list_users
 Obtenir la liste des sessions connectées.
 
@@ -51,6 +44,14 @@ Dans tous les cas, le serveur enverra le code retour suivant :
 
     rep 002 -- cmd end
 
+#### ping
+Envoie un ping. Le serveur ne renverra rien suite à la commande `ping`.
+
+    ping [<nombre_entier>]
+
+Le paramètre semble ne servir à rien.
+
+
 #### state
 Permet de modifier le statut de la session. Le serveur ne renverra rien suite à la commande `state`.
 
@@ -62,6 +63,13 @@ Permet de modifier le statut de la session. Le serveur ne renverra rien suite à
 | timestamp | (OPTIONNEL) Le _timestamp_ actuel  |
 
 L'utilisation d'un autre statut n'est pas interdite, il faudra juste prendre en considération qu'il ne sera peut-être pas géré par le client utilisé par les autres personnes connectées.
+
+#### version
+Retourne des informations (nom du serveur, version, date de compilation) sur le serveur.
+
+    version
+
+**Attention :** Cette commande ne fonctionne que sur le serveur Psychic.
 
 
 ## Les codes de statut
