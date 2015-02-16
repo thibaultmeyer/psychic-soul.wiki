@@ -10,6 +10,22 @@
 Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d'une commande sont obligatoirement séparés par un espace.
 
 
+## Les commandes
+
+#### state
+Permet de modifier le statut de la session.
+
+    state <statut>[:<timestamp_actuel>]
+
+	
+| Variable | Description |
+|----------|-------------|
+| status | actif, away, idle, lock, server, none |
+| timestamp | (OPTIONNEL) Le _timestamp_ actuel  |
+
+L'utilisation d'un autre statut n'est pas interdite, il faudra juste prendre en considération qu'il ne sera peut-être pas géré par le client utilisé par les autres personnes connectées.
+
+
 ## Les codes de statut
 Certaines commandes retourneront un code de statut pour informer le client du résultat de leur exécution. Il se présentera toujours sous cette forme :
 
