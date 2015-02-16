@@ -1,18 +1,38 @@
 ## Sommaire
 * [A propos du protocole](#a-propos-du-protocole)
 * [Les commandes](#les-commandes)
-  * [State](#state)
+  * [state](#state)
+  * [list_users](#list_users)
 * [Les codes de statut](#les-codes-de-statut)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
   * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
 * [Ping](#ping)
 
+
 ## A propos du protocole
 Le protocole de communication Netsoul est basé sur un format texte. Toutes les commandes envoyées ou reçues sont terminées par un simple saut à la ligne (\n). De plus, les différents arguments d'une commande sont obligatoirement séparés par un espace.
 
+Il existe deux façons d'identifier une session, soit par le nom d'utilisateur qui a permis de l'ouvrir, soit par son _file descriptor_. Dans le cas d'un _file descriptor_, la valeur devra être préfixée d'un double point (:). L'utilisation du _file descriptor_ est utile lors d'un envoi de messages à une session particulière et pas à toutes les sessions ouvertes, par exemple, par l'utilisateur login_n.
+
+Certaines commandes acceptent également une liste d'identifiant, cette liste devra être placée entre accolades et ne devra contenir aucun espace. Une liste peut mélanger des noms d'utilisateur avec des _file descriptors_.
+
+    {login_n}
+    {login_n,login_b}
+    {login_n,:40658}
+    {:35687,:12345}
+
 
 ## Les commandes
+
+#### list_users
+Obtenir la liste des sessions connectées.
+
+    list_users [<filtre>]
+	
+| Variable | Description |
+|----------|-------------|
+| filtre | (OPTIONNEL) Filtrer les résultats via le nom d'utilisateur ou le _file descriptor_. L'utilisation d'une liste est possible. |
 
 #### state
 Permet de modifier le statut de la session. Le serveur ne renverra rien suite à la commande `state`.
