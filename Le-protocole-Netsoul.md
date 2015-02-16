@@ -15,7 +15,7 @@ Le protocole de communication Netsoul est basé sur un format texte. Toutes les 
 #### state
 Permet de modifier le statut de la session. Le serveur ne renverra rien suite à la commande `state`.
 
-    state <statut>[:<timestamp_actuel>]
+    state <statut>[:<timestamp>]
 	
 | Variable | Description |
 |----------|-------------|
