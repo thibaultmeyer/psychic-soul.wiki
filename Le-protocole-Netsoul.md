@@ -3,9 +3,11 @@
 * [Les commandes](#les-commandes)
   * [attach](#attach)
   * [list_users](#list_users)
+  * [msg_user](#msg_user)
   * [ping](#ping)
   * [state](#state)
   * [version](#version)
+  * [who](#who)
 * [Les codes de statut](#les-codes-de-statut)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
@@ -46,7 +48,7 @@ Obtenir la liste des sessions connectées.
 	
 | Variable | Description |
 |----------|-------------|
-| filtre | (OPTIONNEL) Filtrer les résultats via le nom d'utilisateur ou le _file descriptor_. L'utilisation d'une liste est possible. |
+| filtre | (OPTIONNEL) Filtrer les résultats via le nom d'utilisateur ou le _file descriptor_. L'utilisation d'une liste est possible |
 
 Le serveur retournera les résultats de la commandes en suivant ce format :
 
@@ -55,6 +57,18 @@ Le serveur retournera les résultats de la commandes en suivant ce format :
 Dans tous les cas, le serveur enverra le code retour suivant :
 
     rep 002 -- cmd end
+
+#### msg_user
+Envoie un message à un ou plusieurs destinataires.
+
+    <préfixe> msg_user <dest> msg <message>
+
+| Variable | Description |
+|----------|-------------|
+| préfixe | cmd, user_cmd |
+| dest | Le ou les destinataires du message. L'utilisation d'une liste est possible |
+| message | Le message à envoyer. Il devra obligatoirement être URL encodé (RFC 3986: Percent Encoding) |
+
 
 #### ping
 Envoie un ping. Le serveur ne renverra rien suite à la commande `ping`.
@@ -83,6 +97,16 @@ Retourne des informations (nom du serveur, version, date de compilation) sur le 
     version
 
 **Attention :** Cette commande ne fonctionne que sur le serveur Psychic.
+
+#### who
+La commande `who` permet d'obtenir des informations sur les utilisateurs connectés.
+
+    <préfixe> who <who>
+
+| Variable | Description |
+|----------|-------------|
+| préfixe | cmd, user_cmd |
+| who | La personne recherchée (sont nom d'utilisateur ou son _file_descriptor_). L'utilisation d'une liste est possible |
 
 
 ## Les codes de statut
