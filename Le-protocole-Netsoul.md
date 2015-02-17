@@ -2,6 +2,7 @@
 * [A propos du protocole](#a-propos-du-protocole)
 * [Les commandes](#les-commandes)
   * [attach](#attach)
+  * [exit](#exit)
   * [list_users](#list_users)
   * [msg_user](#msg_user)
   * [ping](#ping)
@@ -40,6 +41,13 @@ Le serveur enverra le code retour suivant :
 
     rep 002 -- cmd end
 
+
+#### exit
+Termine la session. Le serveur fermera automatiquement la connexion dès la réception de cette commande.
+
+    exit
+
+Il est également possible d'utiliser la commande `quit` qui donnera le même résultat.
 
 #### list_users
 Obtenir la liste des sessions connectées.
