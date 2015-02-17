@@ -29,7 +29,7 @@ Certaines commandes acceptent également une liste d'identifiant, cette liste de
 ## Les commandes
 
 #### attach
-La commande `attach` permet aux utilisateurs externes de libérer l'accès à d'autres _daemons_ internes à IONIS tels que les news ou l'accès à internet.
+La commande `attach` permet aux utilisateurs externes de libérer l'accès à d'autres _daemons_ internes tels que les news ou l'accès à internet.
 
     attach
 
