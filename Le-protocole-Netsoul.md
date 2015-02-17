@@ -1,6 +1,7 @@
 ## Sommaire
 * [A propos du protocole](#a-propos-du-protocole)
 * [Les commandes](#les-commandes)
+  * [attach](#attach)
   * [list_users](#list_users)
   * [ping](#ping)
   * [state](#state)
@@ -26,6 +27,16 @@ Certaines commandes acceptent également une liste d'identifiant, cette liste de
 
 
 ## Les commandes
+
+#### attach
+La commande `attach` permet aux utilisateurs externes de libérer l'accès à d'autres _daemons_ internes à IONIS tels que les news ou l'accès à internet.
+
+    attach
+
+Le serveur enverra le code retour suivant :
+
+    rep 002 -- cmd end
+
 
 #### list_users
 Obtenir la liste des sessions connectées.
