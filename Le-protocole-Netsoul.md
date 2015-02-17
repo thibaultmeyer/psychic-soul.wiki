@@ -8,6 +8,7 @@
   * [ping](#ping)
   * [state](#state)
   * [version](#version)
+  * [watch_log_user](#watch_log_user)
   * [who](#who)
 * [Les codes de statut](#les-codes-de-statut)
 * [Authentification](#authentification)
@@ -106,6 +107,18 @@ Retourne des informations (nom du serveur, version, date de compilation) sur le 
 
 **Attention :** Cette commande ne fonctionne que sur le serveur Psychic.
 
+
+#### watch_log_user
+Met en place une liste de noms d'utilisateur pour lesquels le client souhaite être avertis des changements de statut.
+
+    <préfixe> watch_log_user <utilisateur>
+
+| Variable | Description |
+|----------|-------------|
+| préfixe | cmd, user_cmd |
+| utilisateur | Le ou les utilisateurs à surveiller. L'utilisation d'une liste est possible |
+
+
 #### who
 La commande `who` permet d'obtenir des informations sur les utilisateurs connectés.
 
@@ -115,6 +128,7 @@ La commande `who` permet d'obtenir des informations sur les utilisateurs connect
 |----------|-------------|
 | préfixe | cmd, user_cmd |
 | who | La personne recherchée (sont nom d'utilisateur ou son _file_descriptor_). L'utilisation d'une liste est possible |
+
 
 
 ## Les codes de statut
