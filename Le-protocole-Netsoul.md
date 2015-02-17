@@ -25,6 +25,7 @@ Certaines commandes acceptent également une liste d'identifiant, cette liste de
     {login_n,:40658}
     {:35687,:12345}
 
+D'une manière générale, les commandes utilisateurs doivent être préfixées d'un _user_cmd_ quand on est à l'extérieur du PIE, et d'un _cmd_ quand on est à l'intérieur du PIE. Dans la liste des commandes disponibles ci-dessous, il sera précisé quand l'utilisation d'un préfixe est nécessaire.
 
 ## Les commandes
 
@@ -144,7 +145,6 @@ Suivant la valeur choisie pour le premier paramètre, certaines commandes à env
 | user | cmd |
 | ext_user | user_cmd |
 
-**Attention :** Le protocole manquant cruellement de documentation et vu le mutisme dans lequel se mure les développeurs actuels du serveur officiel, le fait que les commandes soient préfixées différemment n'est que pure hypothèse (Seul le client [Rubysoul](https://github.com/fenicks/rubysoul/) semble prendre en compte cette subtilité). La totalité des clients utilisés aujourd'hui ne supportent que l'authentification _externe_ via la méthode basique (MD5) et Kerberos (et encore pas tous pour ce dernier).
 
 
 #### Utilisation de la méthode basique (MD5)
