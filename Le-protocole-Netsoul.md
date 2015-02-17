@@ -11,6 +11,7 @@
   * [watch_log_user](#watch_log_user)
   * [who](#who)
 * [Les codes de statut](#les-codes-de-statut)
+* [Les messages serveur](#les-messages-serveur)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
   * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
@@ -162,6 +163,7 @@ Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psych
 | 737 | too many sessions opened |
 
 
+## Les messages serveur
 
 ## Authentification
 Dès que la connexion est établie, le serveur doit envoyer une chaîne de caractères respectant le format suivant :
