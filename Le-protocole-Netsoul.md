@@ -66,10 +66,11 @@ Le paramètre est optionnel et semble ne servir à rien.
 #### state
 Permet de modifier le statut de la session. Le serveur ne renverra rien suite à la commande `state`.
 
-    state <statut>[:<timestamp>]
+    <préfixe> state <statut>[:<timestamp>]
 	
 | Variable | Description |
 |----------|-------------|
+| préfixe | cmd, user_cmd |
 | statut | actif, away, idle, lock, server, none |
 | timestamp | (OPTIONNEL) Le _timestamp_ actuel  |
 
