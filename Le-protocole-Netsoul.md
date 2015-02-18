@@ -337,14 +337,14 @@ En cas de réussite, le serveur retournera :
 
 #### Utilisation de Kerberos
 
-    (ext_)user_klog <token_b64> <système> <location> <user_group> <client_name>
+    (ext_)user_klog <token_b64> <système> <location> <groupe> <client_name>
 
 | Variable | Description | Limitation |
 |----------|-------------|------------|
 | token_b64 | Votre nom d'utilisateur | Seuls les caractères de A à Z, a à z, 9 à 0, _tiret_ et _underscore_ sont autorisés. Taille maximum: 35 |
 | système | Le système d'exploitation | Doit être URL encodé, Taille maximum: 64 |
 | location | Où vous trouvez-vous ? | Doit être URL encodé, Taille maximum: 64 |
-| user_group | Le groupe de l'utilisateur | Doit être URL encodé, Taille maximum: 20 |
+| groupe | Le groupe de l'utilisateur | Doit être URL encodé, Taille maximum: 20 |
 | client_name | Le nom du client (ex: Instantbird) | Doit être URL encodé, Taille maximum: 64 |
 
 En cas de réussite, le serveur retournera :
