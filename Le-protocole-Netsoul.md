@@ -12,6 +12,7 @@
   * [who](#who)
 * [Les codes de statut](#les-codes-de-statut)
 * [Les messages serveur](#les-messages-serveur)
+  * [watch_log_user](#watch_log_user-1)
   * [ping](#ping-1)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
@@ -179,7 +180,6 @@ Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 se
 #### watch_log_user
 Lorsqu'un utilisateur surveillé change de statut, le serveur enverra un message respectant ce schéma :
 
-    user_cmd 364:user:1/3:mycroft@213.36.79.53:~:death.minithins.net:ext | state actif:1036142863
     <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | state <statut>[:<timestamp>]
 
 | Variable | Description |
@@ -195,6 +195,12 @@ Lorsqu'un utilisateur surveillé change de statut, le serveur enverra un message
 | groupe | Le groupe de l'utilisateur surveillé (ex: epitech_2012) |
 | statut | Le nouveau statut de l'utilisateur surveillé |
 | timestamp | (OPTIONNEL) Le timestamp de quand à eu lieu le changement de statut |
+
+Voici quelques exemples :
+
+    user_cmd 364:user:1/3:login_n@172.42.42.135:~:sm303:epitech_2012 | state login
+    user_cmd 364:user:1/3:login_n@172.42.42.135:~:sm303:epitech_2012 | state actif:1424267372
+    user_cmd 364:user:1/3:login_n@172.42.42.135:~:sm303:epitech_2012 | state logout
 
 Les statuts _login_ et _logout_ sont automatiquement transmis par le serveur quand l'utilisateur surveillé se connecte ou se déconnecte.
 
