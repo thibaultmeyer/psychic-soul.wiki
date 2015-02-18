@@ -19,6 +19,7 @@
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
   * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
+  * [Utilisation de Kerberos](#utilisation-de-kerberos)
 
 
 ## A propos du protocole
@@ -296,11 +297,10 @@ Dans le cas _ext_user_, Les deuxième et troisième paramètres sont doivent êt
 
 Suivant la valeur choisie pour le premier paramètre, certaines commandes à envoyer au serveur ne seront pas préfixées de la même manière.
 
-| Val. du 1er paramètre | Préfixe |
-|-----------------------|--------|
-| user | cmd |
-| ext_user | user_cmd |
-
+| - | Intérieur | Extérieur|
+|---|-------|----------|
+| **Authentification** | user | ext_user  |
+| **Commande** | cmd | user_cmd |
 
 
 #### Utilisation de la méthode basique (MD5)
@@ -321,7 +321,7 @@ Les valeurs à utiliser pour les variables _hash_md5_, _host_client_ et _port_cl
 
 Le client devra alors envoyer sa requête d'authentification :
 
-    ext_user_log <login> <hash> <client_name> <location>
+    (ext_)user_log <login> <hash> <client_name> <location>
 
 | Variable | Description | Limitation |
 |----------|-------------|------------|
@@ -329,6 +329,23 @@ Le client devra alors envoyer sa requête d'authentification :
 | hash | Le hash MD5 généré à l'instant | - |
 | client_name | Le nom du client (ex: Instantbird) | Doit être URL encodé, Taille maximum: 64 |
 | location | Où vous trouvez-vous ? | Doit être URL encodé, Taille maximum: 64 |
+
+En cas de réussite, le serveur retournera :
+
+    rep 002 -- cmd end
+
+
+#### Utilisation de Kerberos
+
+    (ext_)user_klog <token_b64> <système> <location> <user_group> <client_name>
+
+| Variable | Description | Limitation |
+|----------|-------------|------------|
+| token_b64 | Votre nom d'utilisateur | Seuls les caractères de A à Z, a à z, 9 à 0, _tiret_ et _underscore_ sont autorisés. Taille maximum: 35 |
+| système | Le système d'exploitation | Doit être URL encodé, Taille maximum: 64 |
+| location | Où vous trouvez-vous ? | Doit être URL encodé, Taille maximum: 64 |
+| user_group | Le groupe de l'utilisateur | Doit être URL encodé, Taille maximum: 20 |
+| client_name | Le nom du client (ex: Instantbird) | Doit être URL encodé, Taille maximum: 64 |
 
 En cas de réussite, le serveur retournera :
 
