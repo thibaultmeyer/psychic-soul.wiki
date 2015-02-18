@@ -238,7 +238,7 @@ Les statuts _login_ et _logout_ sont automatiquement transmis par le serveur qua
 #### who
 Ces messages seront reçus suite à la commande `who`.
 
-    <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | who <fd2> <login2> <adresse_ip2> <timestamp_conn> <timestamp_update> <confiance_client2> <confiance_utilisateur2> <système2> <location2> <groupe2> <statut2>[:<timestamp_statut>] <client_name>
+    <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | who <fd2> <login2> <adresse_ip2> <timestamp_conn> <timestamp> <confiance_client2> <confiance_utilisateur2> <système2> <location2> <groupe2> <statut2>[:<timestamp_statut>] <client_name>
     <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | who rep 002 -- cmd end
 
 | Variable | Description |
@@ -256,7 +256,7 @@ Ces messages seront reçus suite à la commande `who`.
 | login2 | Le nom d'utilisateur |
 | adresse_ip2 | L'adresse IP de l'utilisateur |
 | timestamp_conn | Le _timestamp_ de connexion |
-| timestamp_update | Le _timestamp_ de dernière modification du statut |
+| timestamp | Le _timestamp_ actuel |
 | confiance_client2 | Le niveau de confiance du client |
 | confiance_utilisateur2 | Le niveau de confiance de l'utilisateur |
 | système2 | Le système d'exploitation de l'utilisateur |
