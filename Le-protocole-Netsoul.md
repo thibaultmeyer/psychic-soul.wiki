@@ -13,8 +13,9 @@
 * [Les codes de statut](#les-codes-de-statut)
 * [Les messages serveur](#les-messages-serveur)
   * [msg_user, new_mail et les autres notifications](#msg_user-new_mail-et-les-autres-notifications)
-  * [watch_log_user](#watch_log_user-1)
   * [ping](#ping-1)
+  * [watch_log_user](#watch_log_user-1)
+  * [who](#who-1)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
   * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
@@ -168,15 +169,6 @@ Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psych
 
 ## Les messages serveur
 
-#### Ping
-En cas d'inactivité, le serveur peut envoyer un message `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
-
-Par exemple, si le serveur envoie le message suivant à un client inactif :
-
-    ping 10
-
-Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucunes commandes particulières à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
-
 #### msg_user, new_mail, et les autres notifications
 La plupart des messages reçus du serveur suivront le schéma suivant :
 
@@ -205,6 +197,15 @@ Ou encore la réception d'une notification de réception d'un nouveau courriel :
     user_cmd 0:mail:9/9:_deamon:: | new_mail -f login_n@epitech.eu %28test%20email%29
 
 
+#### Ping
+En cas d'inactivité, le serveur peut envoyer un message `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
+
+Par exemple, si le serveur envoie le message suivant à un client inactif :
+
+    ping 10
+
+Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucunes commandes particulières à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
+
 
 #### watch_log_user
 Lorsqu'un utilisateur surveillé change de statut, le serveur enverra un message respectant ce schéma :
@@ -232,6 +233,38 @@ Voici quelques exemples :
     user_cmd 364:user:1/3:login_n@172.42.42.135:~:sm303:epitech_2012 | state logout
 
 Les statuts _login_ et _logout_ sont automatiquement transmis par le serveur quand l'utilisateur surveillé se connecte ou se déconnecte.
+
+
+#### who
+Lorsqus
+
+    <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | who <fd2> <login2> <adresse_ip2> <timestamp_conn> <timestamp_update> <confiance_client2> <confiance_utilisateur2> <système2> <location2> <groupe2> <statut2>[:<timestamp_statut>] <client_name>
+
+| Variable | Description |
+|----------|-------------|
+| préfixe | cmd, user_cmd |
+| fd | Votre _file descriptor_ |
+| confiance_client | Votre niveau de confiance client |
+| confiance_utilisateur | Votre niveau de confiance utilisateur |
+| login | Votre nom d'utilisateur |
+| adresse_ip | Votre adresse IP |
+| système | Votre système d'exploitation |
+| location | Votre localisation |
+| groupe | Votre groupe |
+| fd2 | Le _file descriptor_ de l'utilisateur |
+| login2 | Le nom d'utilisateur |
+| adresse_ip2 | L'adresse IP de l'utilisateur |
+| timestamp_conn | Le _timestamp_ de connexion |
+| timestamp_update | Le _timestamp_ de dernière modification du statut |
+| confiance_client2 | Le niveau de confiance du client |
+| confiance_utilisateur2 | Le niveau de confiance de l'utilisateur |
+| système2 | Le système d'exploitation de l'utilisateur |
+| location2 | La localisation de l'utilisateur |
+| groupe2 | Le groupe de l'utilisateur |
+| statut2 | Le statut de l'utilisateur |
+| timestamp_statut | (OPTIONNELLE) Le _timestamp_ de modification du statut |
+| client_name | Le nom du client utilisé par l'utilisateur |
+
 
 
 ## Authentification
