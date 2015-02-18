@@ -60,7 +60,7 @@ Obtenir la liste des sessions connectées.
 	
 | Variable | Description |
 |----------|-------------|
-| filtre | (OPTIONNEL) Filtrer les résultats via le nom d'utilisateur ou le _file descriptor_. L'utilisation d'une liste est possible |
+| filtre | (OPTIONNELLE) Filtrer les résultats via le nom d'utilisateur ou le _file descriptor_. L'utilisation d'une liste est possible |
 
 Le serveur retournera les résultats de la commandes en suivant ce format :
 
@@ -87,7 +87,7 @@ Envoie un ping. Le serveur ne renverra rien suite à la commande `ping`.
 
     ping [<nombre_entier>]
 
-Le paramètre est optionnel et semble ne servir à rien.
+La variable "nombre_entier" est optionnelle et semble ne servir à rien.
 
 
 #### state
@@ -99,7 +99,7 @@ Permet de modifier le statut de la session. Le serveur ne renverra rien suite à
 |----------|-------------|
 | préfixe | cmd, user_cmd |
 | statut | actif, away, idle, lock, server, none |
-| timestamp | (OPTIONNEL) Le _timestamp_ actuel  |
+| timestamp | (OPTIONNELLE) Le _timestamp_ actuel  |
 
 L'utilisation d'un autre statut n'est pas interdite, il faudra juste prendre en considération qu'il ne sera peut-être pas géré par le client utilisé par les autres personnes connectées.
 
@@ -194,7 +194,7 @@ Lorsqu'un utilisateur surveillé change de statut, le serveur enverra un message
 | location | La localisation de l'utilisateur surveillé |
 | groupe | Le groupe de l'utilisateur surveillé (ex: epitech_2012) |
 | statut | Le nouveau statut de l'utilisateur surveillé |
-| timestamp | (OPTIONNEL) Le timestamp de quand à eu lieu le changement de statut |
+| timestamp | (OPTIONNELLE) Le timestamp de quand à eu lieu le changement de statut |
 
 Voici quelques exemples :
 
