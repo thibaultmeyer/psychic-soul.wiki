@@ -167,9 +167,9 @@ Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psych
 ## Les messages serveur
 
 #### Ping
-En cas d'inactivité, le serveur peut envoyer une commande `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
+En cas d'inactivité, le serveur peut envoyer un message `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
 
-Par exemple, si le serveur envoie la commande suivante à un client inactif :
+Par exemple, si le serveur envoie le message suivant à un client inactif :
 
     ping 10
 
