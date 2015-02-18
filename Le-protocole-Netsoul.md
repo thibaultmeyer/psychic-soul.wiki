@@ -194,7 +194,7 @@ La plupart des messages reçus du serveur suivront le schéma suivant :
 | location | La localisation de l'émetteur |
 | groupe | Le groupe de l'émetteur |
 | commande | La commande ayant provoquée la réception de ce message (ex: msg, new_mail, ...) |
-| data | Les données relatives à la commande |
+| data | (OPTIONNELLE) Les données relatives à la commande, Elles peuvent être séparées par des espaces (suivant la commande)  |
 
 Par exemple, la réception d'un message de l'utilisateur login_n :
 
@@ -203,6 +203,8 @@ Par exemple, la réception d'un message de l'utilisateur login_n :
 Ou encore la réception d'une notification de réception d'un nouveau courriel :
 
     user_cmd 0:mail:9/9:_deamon:: | new_mail -f login_n@epitech.eu %28test%20email%29
+
+
 
 #### watch_log_user
 Lorsqu'un utilisateur surveillé change de statut, le serveur enverra un message respectant ce schéma :
