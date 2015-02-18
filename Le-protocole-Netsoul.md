@@ -33,6 +33,7 @@ Certaines commandes acceptent également une liste d'identifiant, cette liste de
 D'une manière générale, les commandes utilisateurs doivent être préfixées d'un _user_cmd_ quand on est à l'extérieur du PIE, et d'un _cmd_ quand on est à l'intérieur du PIE. Dans la liste des commandes disponibles ci-dessous, il sera précisé quand l'utilisation d'un préfixe est nécessaire.
 
 ## Les commandes
+Pour les commandes relative à l'authentification, reportez-vous au paragraphe [Authentification](#authentification).
 
 #### attach
 La commande `attach` permet aux utilisateurs externes de libérer l'accès à d'autres _daemons_ internes tels que les news ou l'accès à internet.
