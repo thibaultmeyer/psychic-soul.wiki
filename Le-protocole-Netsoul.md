@@ -12,7 +12,7 @@
   * [who](#who)
 * [Les codes de statut](#les-codes-de-statut)
 * [Les messages serveur](#les-messages-serveur)
-  * [msg_user, new_mail et les autres notifications](#msg_user-new_mail-et-autres-notification)
+  * [msg_user, new_mail et les autres notifications](#msg_user-new_mail-et-les-autres-notifications)
   * [watch_log_user](#watch_log_user-1)
   * [ping](#ping-1)
 * [Authentification](#authentification)
@@ -177,7 +177,7 @@ Par exemple, si le serveur envoie le message suivant à un client inactif :
 
 Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucunes commandes particulières à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
 
-#### msg_user, new_mail, et autres notification
+#### msg_user, new_mail, et les autres notifications
 La plupart des messages reçus du serveur suivront le schéma suivant :
 
     <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | <commande> <data>
