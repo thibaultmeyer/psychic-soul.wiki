@@ -13,6 +13,7 @@
 * [Les codes de statut](#les-codes-de-statut)
 * [Les messages serveur](#les-messages-serveur)
   * [watch_log_user](#watch_log_user-1)
+  * [msg_user](#msg_user-1)
   * [ping](#ping-1)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
@@ -176,6 +177,32 @@ Par exemple, si le serveur envoie le message suivant à un client inactif :
 
 Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucunes commandes particulières à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
 
+#### msg_user, new_mail, et autres notification
+La plupart des messages reçus du serveur suivront le schéma suivant :
+
+    <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | <commande> <data>
+
+| Variable | Description |
+|----------|-------------|
+| préfixe | cmd, user_cmd |
+| fd | Le _file descriptor_ de l'émetteur |
+| confiance_client | Le niveau de confiance du client de l'émetteur  |
+| confiance_utilisateur | Le niveau de confiance de l'émetteur  |
+| login | Le nom d'utilisateur de l'émetteur |
+| adresse_ip | L'adresse IP de l'émetteur |
+| système | Le système d'exploitation de l'émetteur |
+| location | La localisation de l'émetteur |
+| groupe | Le groupe de l'émetteur |
+| commande | La commande ayant provoquée la réception de ce message (ex: msg, new_mail, ...) |
+| data | Les données relatives à la commande |
+
+Par exemple, la réception d'un message de l'utilisateur login_n :
+
+    user_cmd 364:user:1/3:login_n@172.42.42.135:~:sm303:epitech_2012 | msg salut%20vieux
+
+Ou encore la réception d'une notification de réception d'un nouveau courriel :
+
+    user_cmd 0:mail:9/9:_deamon:: | new_mail -f login_n@epitech.eu %28test%20email%29
 
 #### watch_log_user
 Lorsqu'un utilisateur surveillé change de statut, le serveur enverra un message respectant ce schéma :
