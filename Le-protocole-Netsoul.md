@@ -104,7 +104,7 @@ Permet de modifier le statut de la session. Le serveur ne renverra rien suite à
 | statut | actif, away, idle, lock, server, none |
 | timestamp | (OPTIONNELLE) Le _timestamp_ actuel  |
 
-L'utilisation d'un autre statut n'est pas interdite, il faudra juste prendre en considération qu'il ne sera peut-être pas géré par le client utilisé par les autres personnes connectées.
+L'utilisation d'un autre statut n'est pas interdite, il faudra juste prendre en considération qu'il ne sera peut-être pas géré par le client utilisé par les autres personnes connectées. La longueur du  statut ne devra pas dépasser les 20 caractères.
 
 #### version
 Retourne des informations (nom du serveur, version, date de compilation) sur le serveur.
