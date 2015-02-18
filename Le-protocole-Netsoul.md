@@ -236,9 +236,10 @@ Les statuts _login_ et _logout_ sont automatiquement transmis par le serveur qua
 
 
 #### who
-Lorsqus
+Ces messages seront reçus suite à la commande `who`.
 
     <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | who <fd2> <login2> <adresse_ip2> <timestamp_conn> <timestamp_update> <confiance_client2> <confiance_utilisateur2> <système2> <location2> <groupe2> <statut2>[:<timestamp_statut>] <client_name>
+    <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | who rep 002 -- cmd end
 
 | Variable | Description |
 |----------|-------------|
@@ -265,6 +266,11 @@ Lorsqus
 | timestamp_statut | (OPTIONNELLE) Le _timestamp_ de modification du statut |
 | client_name | Le nom du client utilisé par l'utilisateur |
 
+Exemple :
+
+    | who 1419 login_n 172.42.42.156 1067515354 1067522535 1 3 NetBsd_wse bocal_r1p1 wheel idle:1067522086 bNetsoul
+    | who 1419 login_n 172.42.42.156 1067545664 1067545864 1 3 fedora14 sm303 epitech_2012 actif:1067522086 bNetsoul
+    | who rep 002 -- cmd end
 
 
 ## Authentification
