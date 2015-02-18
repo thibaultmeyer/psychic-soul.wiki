@@ -63,7 +63,7 @@ Obtenir la liste des sessions connectées.
 
 Le serveur retournera les résultats de la commandes en suivant ce format :
 
-    <file_descriptor> <login> <ip_address> <timestamp_conn> <timestamp_update> <niveau_confiance_client> <niveau_confiance_utilisateur> <système> <location> <groupe> <état>:<timestamp>
+    <file_descriptor> <login> <addresse_ip> <timestamp_conn> <timestamp_update> <niveau_confiance_client> <niveau_confiance_utilisateur> <système> <location> <groupe> <état>:<timestamp>
 
 Dans tous les cas, le serveur enverra le code retour suivant :
 
@@ -174,6 +174,29 @@ Par exemple, si le serveur envoie le message suivant à un client inactif :
     ping 10
 
 Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucunes commandes particulières à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
+
+
+#### watch_log_user
+Lorsqu'un utilisateur surveillé change de statut, le serveur enverra un message respectant ce schéma :
+
+    user_cmd 364:user:1/3:mycroft@213.36.79.53:~:death.minithins.net:ext | state actif:1036142863
+    <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | state <statut>[:<timestamp>]
+
+| Variable | Description |
+|----------|-------------|
+| préfixe | cmd, user_cmd |
+| fd | Le _file descriptor_ du client surveillé |
+| confiance_client | Le niveau de confiance du client surveillé  |
+| confiance_utilisateur | Le niveau de confiance de l'utilisateur surveillé  |
+| login | Le nom d'utilisateur de la personne surveillée |
+| adresse_ip | L'adresse IP de l'utilisateur surveillé |
+| système | Le système d'exploitation de l'utilisateur surveillé |
+| location | La localisation de l'utilisateur surveillé |
+| groupe | Le groupe de l'utilisateur surveillé (ex: epitech_2012) |
+| statut | Le nouveau statut de l'utilisateur surveillé |
+| timestamp | (OPTIONNEL) Le timestamp de quand à eu lieu le changement de statut |
+
+Les statuts _login_ et _logout_ sont automatiquement transmis par le serveur quand l'utilisateur surveillé se connecte ou se déconnecte.
 
 
 ## Authentification
