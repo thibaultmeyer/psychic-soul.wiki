@@ -12,10 +12,10 @@
   * [who](#who)
 * [Les codes de statut](#les-codes-de-statut)
 * [Les messages serveur](#les-messages-serveur)
+  * [ping](#ping-1)
 * [Authentification](#authentification)
   * [Choix de l'agent](#choix-de-lagent)
   * [Utilisation de la méthode basique (MD5)](#utilisation-de-la-méthode-basique-md5)
-* [Ping](#ping-1)
 
 
 ## A propos du protocole
@@ -166,6 +166,16 @@ Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psych
 
 ## Les messages serveur
 
+#### Ping
+En cas d'inactivité, le serveur peut envoyer une commande `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
+
+Par exemple, si le serveur envoie la commande suivante à un client inactif :
+
+    ping 10
+
+Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucunes commandes particulières à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
+
+
 ## Authentification
 Dès que la connexion est établie, le serveur doit envoyer une chaîne de caractères respectant le format suivant :
 
@@ -226,13 +236,3 @@ Le client devra alors envoyer sa requête d'authentification :
 En cas de réussite, le serveur retournera :
 
     rep 002 -- cmd end
-
-
-## Ping
-En cas d'inactivité, le serveur peut envoyer une commande `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
-
-Par exemple, si le serveur envoie la commande suivante à un client inactif :
-
-    ping 10
-
-Le client est averti que s'il n'envoie pas de nouvelles commandes dans les 10 secondes, sa connexion sera fermée. S'il n'a aucunes commandes particulières à envoyer dans l'immédiat, le client peut simplement répondre avec la commande `ping`.
