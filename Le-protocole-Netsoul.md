@@ -217,10 +217,10 @@ Le client devra alors envoyer sa requête d'authentification :
 
 | Variable | Description | Limitation |
 |----------|-------------|------------|
-| login | Votre nom d'utilisateur | Seuls les caractères de A à Z, a à z, 9 à 0, _tiret_ et _underscore_ sont autorisés. Taille maximal: 35 |
+| login | Votre nom d'utilisateur | Seuls les caractères de A à Z, a à z, 9 à 0, _tiret_ et _underscore_ sont autorisés. Taille maximum: 35 |
 | hash | Le hash MD5 généré à l'instant | - |
-| client_name | Le nom du client (ex: Instantbird) | Doit être URL encodé, Taille maximal: 64 |
-| location | Où vous trouvez-vous ? | Doit être URL encodé, Taille maximal: 64 |
+| client_name | Le nom du client (ex: Instantbird) | Doit être URL encodé, Taille maximum: 64 |
+| location | Où vous trouvez-vous ? | Doit être URL encodé, Taille maximum: 64 |
 
 En cas de réussite, le serveur retournera :
 
