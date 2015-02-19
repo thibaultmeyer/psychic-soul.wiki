@@ -44,7 +44,7 @@ Une fois l'exécution de la commande `maven package` terminée, le binaire du se
 Une fois le serveur compilé, il suffit d'utiliser la commande `java`.
 
     #> cd target
-    #> java -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.0.2.jar
+    #> java -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.1.0.jar
 
 
 
@@ -57,9 +57,9 @@ Pour télécharger la dernière version publiée du serveur (_psychic-soul_java8
 #### Exécution du serveur
 Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la commande `java`.
 
-    #> tar xvf psychic-soul_java8_1-0-2.tar
-    #> cd psychic-soul_java8_1-0-2
-    #> java -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.0.2.jar
+    #> tar xvf psychic-soul_java8_1-1-0.tar
+    #> cd psychic-soul_java8_1-1-0
+    #> java -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.1.0.jar
 
 
 
