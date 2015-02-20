@@ -76,13 +76,14 @@ Dans tous les cas, le serveur enverra le code retour suivant :
 #### msg_user
 Envoie un message à un ou plusieurs destinataires.
 
-    <préfixe> msg_user <dest> msg <message>
+    <préfixe> msg_user <dest> <commande> <argument>[<argument_1> ... <argument_n>]
 
 | Variable | Description |
 |----------|-------------|
 | préfixe | cmd, user_cmd |
 | dest | Le ou les destinataires du message. L'utilisation d'une liste est possible |
-| message | Le message à envoyer. Il devra obligatoirement être URL encodé (RFC 3986: Percent Encoding) |
+| commande | msg |
+| argument | Les arguments de la commande. Ils devront obligatoirement êtres URL encodés (RFC 3986: Percent Encoding) |
 
 
 #### ping
@@ -170,7 +171,7 @@ Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psych
 
 ## Les messages serveur
 
-#### msg_user, new_mail, et les autres notifications
+#### msg, new_mail, et les autres notifications
 La plupart des messages reçus du serveur suivront le schéma suivant :
 
     <préfixe> <fd>:user:<confiance_client>:<confiance_utilisateur>:<login>@<adresse_ip>:<système>:<location>:<groupe> | <commande> <data>
