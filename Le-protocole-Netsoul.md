@@ -82,7 +82,7 @@ Envoie un message à un ou plusieurs destinataires.
 |----------|-------------|
 | préfixe | cmd, user_cmd |
 | dest | Le ou les destinataires du message. L'utilisation d'une liste est possible |
-| commande | msg |
+| commande | La commande à transmettre (msg, new_mail, ...) |
 | argument | Les arguments de la commande. Ils devront obligatoirement êtres URL encodés (RFC 3986: Percent Encoding) |
 
 
