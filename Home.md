@@ -6,6 +6,15 @@ Le projet Psychic est né de la volonté de vouloir concevoir un serveur open-so
 Malheureusement, ni l'exécutable ni les sources ne sont disponibles; ce qui peut être problématique pour les personnes souhaitant concevoir leur propre client ou essayer des clients déjà existants sans pour autant être étudiant du groupe [IONIS](http://www.ionis-group.com/).
 
 
+#### Intégration continue
+
+###### Master
+[![Build Status](https://travis-ci.org/0xbaadf00d/psychic-soul.svg?branch=master)](https://travis-ci.org/0xbaadf00d/psychic-soul)
+
+###### Testing
+[![Build Status](https://travis-ci.org/0xbaadf00d/psychic-soul.svg?branch=testing)](https://travis-ci.org/0xbaadf00d/psychic-soul)
+
+
 #### Sommaire
 * [Accueil](Home)
 * [Installation, Configuration & Exécution](Installation)
