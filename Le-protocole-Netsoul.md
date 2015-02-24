@@ -199,7 +199,7 @@ Ou encore la réception d'une notification de réception d'un nouveau courriel :
     user_cmd 0:mail:9/9:_deamon:: | new_mail -f login_n@epitech.eu %28test%20email%29
 
 
-#### Ping
+#### ping
 En cas d'inactivité, le serveur peut envoyer un message `ping` afin d'avertir le client. Le paramètre fourni correspond au nombre de secondes restantes avant que le serveur ne ferme la connexion.
 
 Par exemple, si le serveur envoie le message suivant à un client inactif :
