@@ -12,7 +12,7 @@
   * [who](#who)
 * [Les codes de statut](#les-codes-de-statut)
 * [Les messages serveur](#les-messages-serveur)
-  * [msg_user, new_mail et les autres notifications](#msg_user-new_mail-et-les-autres-notifications)
+  * [msg, new_mail et les autres notifications](#msg-new_mail-et-les-autres-notifications)
   * [ping](#ping-1)
   * [watch_log_user](#watch_log_user-1)
   * [who](#who-1)
