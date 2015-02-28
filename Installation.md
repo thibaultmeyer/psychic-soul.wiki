@@ -44,7 +44,7 @@ Une fois l'exécution de la commande `maven package` terminée, le binaire du se
 Une fois le serveur compilé, il suffit d'utiliser la commande `java`.
 
     #> cd target
-    #> java -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.1.2.jar
+    #> java -server -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.1.2.jar
 
 
 
@@ -59,7 +59,7 @@ Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la command
 
     #> tar xvf psychic-soul_java8_1-1-2.tar
     #> cd psychic-soul_java8_1-1-2
-    #> java -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.1.2.jar
+    #> java -server -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.1.2.jar
 
 
 
