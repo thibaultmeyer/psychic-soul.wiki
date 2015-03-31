@@ -34,8 +34,8 @@ En plus du JDK, l'outil [Maven](http://maven.apache.org/) devra être installé 
 
     #> git clone https://github.com/0xbaadf00d/psychic-soul.git
     #> cd psychic-soul
-    #> maven compile
-    #> maven package
+    #> mvn compile
+    #> mvn package
 
 Une fois l'exécution de la commande `maven package` terminée, le binaire du serveur, les fichiers de configuration, la documentation ainsi que les dépendances se trouveront dans le répertoire _target_
 
