@@ -57,8 +57,8 @@ Pour télécharger la dernière version publiée du serveur (_psychic-soul_java8
 #### Exécution du serveur
 Une fois les fichiers extraits de l'archive TAR, il suffit d'utiliser la commande `java`.
 
-    #> tar xvf psychic-soul_java8_1-1-2.tar
-    #> cd psychic-soul_java8_1-1-2
+    #> tar xvf psychic-soul_java8_1-2-0.tar
+    #> cd psychic-soul_java8_1-2-0
     #> java -server -Dlog4j.configuration=file:./conf/log4j.xml -Dcore.configuration=file:./conf/configuration.properties -jar psychic-soul_1.2.0.jar
 
 
