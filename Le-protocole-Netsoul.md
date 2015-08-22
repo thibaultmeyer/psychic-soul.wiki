@@ -158,7 +158,7 @@ Certaines commandes retourneront un code de statut pour informer le client du r�
 | 033 | ext user identification fail |
 
 #### Psychic
-Afin d'apporter plus de précision sur les raisons d'un échec, le serveur Psychic apporte quelques codes de statut en plus.
+Afin d'apporter plus de précisions sur les raisons d'un échec, le serveur Psychic apporte quelques codes de statut en plus.
 
 | Code | Message associé |
 |------|-----------------|
