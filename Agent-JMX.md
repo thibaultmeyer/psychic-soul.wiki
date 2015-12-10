@@ -13,6 +13,8 @@ JMX est un standard issu principalement de la spécification [JSR 3](http://jcp.
 ## Qu'expose le serveur Psychic Soul ?
 Le serveur expose ses informations de version (le nom du projet, la version et la date de compilation), le nombre d'utilisateurs connectés ainsi qu'un système de notifications permettant de suivre l'état des sessions en direct.
 
+![JMX][JMXScreen]
+
 
 ## Mise en place rapide
 Par défaut, JMX n'accepte que les connexions locales. Cela peut vite venir gênant si Psychic Soul est installé sur un serveur distant. Vous pouvez ajouter les lignes suivantes à la ligne de commande pour activer l'accès à distance :
@@ -41,3 +43,6 @@ Pour en savoir plus sur la configuration de JMX ainsi que sur les différentes o
 
 * https://docs.oracle.com/javase/8/docs/technotes/guides/management/agent.html
 * http://docs.oracle.com/javase/8/docs/technotes/guides/management/security-windows.html
+
+
+[JMXScreen]: https://dl.dropboxusercontent.com/u/37895949/github.com/psychic-soul/wiki/jmx.png
