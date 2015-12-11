@@ -17,7 +17,7 @@ Le serveur expose ses informations de version (le nom du projet, la version et l
 
 
 ## Mise en place rapide
-Par défaut, JMX n'accepte que les connexions locales. Cela peut vite venir gênant si Psychic Soul est installé sur un serveur distant. Vous pouvez ajouter les lignes suivantes à la ligne de commande pour activer l'accès à distance :
+Par défaut, JMX n'accepte que les connexions locales. Cela peut vite venir gênant si Psychic Soul est installé sur un serveur distant. Vous pouvez ajouter les options suivantes à la ligne de commande pour activer l'accès à distance :
 
 
     -Dcom.sun.management.jmxremote
