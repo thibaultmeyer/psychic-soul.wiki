@@ -5,6 +5,8 @@ Le projet Psychic est né de la volonté de vouloir concevoir un serveur open-so
 
 Malheureusement, ni l'exécutable ni les sources ne sont disponibles; ce qui peut être problématique pour les personnes souhaitant concevoir leur propre client ou essayer des clients déjà existants sans pour autant être étudiant du groupe [IONIS](http://www.ionis-group.com/).
 
+__Edit 19 décembre 2015 :__ Le groupe IONIS n'utilise plus la messagerie Netsoul.
+
 
 
 #### Sommaire
