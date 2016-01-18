@@ -42,7 +42,7 @@ Par défaut, JMX n'accepte que les connexions locales. Cela peut vite venir gên
 Pour en savoir plus sur la configuration de JMX ainsi que sur les différentes options d'authentification pour en protéger l'accès, veuillez consulter les liens suivants :
 
 * https://docs.oracle.com/javase/8/docs/technotes/guides/management/agent.html
-* http://docs.oracle.com/javase/8/docs/technotes/guides/management/security-windows.html
+* https://docs.oracle.com/javase/8/docs/technotes/guides/management/security-windows.html
 
 
 [JMXScreen]: https://dl.dropboxusercontent.com/u/37895949/github.com/psychic-soul/wiki/jmx.png
